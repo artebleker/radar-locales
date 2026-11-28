@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-27T16:08:21-03:00",
+ "actualizado": "2026-11-28T14:44:23-03:00",
  "zona_horaria": "America/Argentina/Buenos_Aires",
  "ventanas_dias": [
   7,
@@ -9,16 +9,16 @@
  ],
  "ventana_defecto": 30,
  "totales_ventana": {
-  "candidatos": 632,
+  "candidatos": 624,
   "por_estado": {
-   "abrio": 32,
-   "por_abrir": 17,
-   "detectado": 583
+   "abrio": 27,
+   "por_abrir": 16,
+   "detectado": 581
   },
   "por_confianza": {
-   "alta": 20,
-   "media": 155,
-   "baja": 457
+   "alta": 16,
+   "media": 153,
+   "baja": 455
   }
  },
  "partidos": [
@@ -51,7 +51,7 @@
    "senales": 29,
    "avisos": [],
    "detalle": {},
-   "segundos": 37.6
+   "segundos": 176.9
   },
   {
    "fuente": "medios_rss",
@@ -60,10 +60,10 @@
    "licencia": "Solo título, medio, fecha y link de cada nota; el contenido es de cada medio",
    "ok": true,
    "error": null,
-   "senales": 12,
+   "senales": 6,
    "avisos": [],
    "detalle": {},
-   "segundos": 136.7
+   "segundos": 92.8
   },
   {
    "fuente": "directorios",
@@ -73,18 +73,19 @@
    "ok": true,
    "error": null,
    "senales": 0,
-   "avisos": [],
+   "avisos": [
+    "Paseo Champagnat: RuntimeError: 0 elementos contra 91 del snapshot; respuesta incompleta",
+    "Remeros Plaza: RuntimeError: 0 elementos contra 81 del snapshot; respuesta incompleta"
+   ],
    "detalle": {
     "Unicenter": 324,
     "Palmas del Pilar": 141,
     "Portal Escobar": 27,
     "Factory San Martín": 31,
-    "Paseo Champagnat": 91,
-    "Remeros Plaza": 81,
     "Soleil Premium Outlet": 80,
     "Tortugas Open Mall": 146
    },
-   "segundos": 249.9
+   "segundos": 249.0
   },
   {
    "fuente": "sucursales",
@@ -106,7 +107,7 @@
     "Simplicity": 17,
     "Havanna": 15
    },
-   "segundos": 246.0
+   "segundos": 245.4
   },
   {
    "fuente": "padron",
@@ -122,7 +123,7 @@
     "periodo": "2026-11",
     "personas_juridicas": 538814
    },
-   "segundos": 3.3
+   "segundos": 2.7
   }
  ],
  "arca": {
@@ -133,6 +134,6 @@
  },
  "repo": "https://github.com/artebleker/radar-locales",
  "version": "1.0.0",
- "commit": "3a2f839e183e32132c5968d77c66f7bca8e39066",
- "hoy": "2026-11-27"
+ "commit": "404b68c77e3c8032a6bf6cd010027b37b632861e",
+ "hoy": "2026-11-28"
 }
