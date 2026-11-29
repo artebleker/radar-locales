@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-28T14:44:23-03:00",
+ "actualizado": "2026-11-29T15:08:09-03:00",
  "zona_horaria": "America/Argentina/Buenos_Aires",
  "ventanas_dias": [
   7,
@@ -9,16 +9,16 @@
  ],
  "ventana_defecto": 30,
  "totales_ventana": {
-  "candidatos": 624,
+  "candidatos": 622,
   "por_estado": {
    "abrio": 27,
-   "por_abrir": 16,
+   "por_abrir": 14,
    "detectado": 581
   },
   "por_confianza": {
    "alta": 16,
-   "media": 153,
-   "baja": 455
+   "media": 150,
+   "baja": 456
   }
  },
  "partidos": [
@@ -51,7 +51,7 @@
    "senales": 29,
    "avisos": [],
    "detalle": {},
-   "segundos": 176.9
+   "segundos": 870.4
   },
   {
    "fuente": "medios_rss",
@@ -60,10 +60,10 @@
    "licencia": "Solo título, medio, fecha y link de cada nota; el contenido es de cada medio",
    "ok": true,
    "error": null,
-   "senales": 6,
+   "senales": 11,
    "avisos": [],
    "detalle": {},
-   "segundos": 92.8
+   "segundos": 133.9
   },
   {
    "fuente": "directorios",
@@ -73,19 +73,18 @@
    "ok": true,
    "error": null,
    "senales": 0,
-   "avisos": [
-    "Paseo Champagnat: RuntimeError: 0 elementos contra 91 del snapshot; respuesta incompleta",
-    "Remeros Plaza: RuntimeError: 0 elementos contra 81 del snapshot; respuesta incompleta"
-   ],
+   "avisos": [],
    "detalle": {
     "Unicenter": 324,
     "Palmas del Pilar": 141,
     "Portal Escobar": 27,
     "Factory San Martín": 31,
+    "Paseo Champagnat": 91,
+    "Remeros Plaza": 81,
     "Soleil Premium Outlet": 80,
     "Tortugas Open Mall": 146
    },
-   "segundos": 249.0
+   "segundos": 250.7
   },
   {
    "fuente": "sucursales",
@@ -107,7 +106,7 @@
     "Simplicity": 17,
     "Havanna": 15
    },
-   "segundos": 245.4
+   "segundos": 246.0
   },
   {
    "fuente": "padron",
@@ -123,7 +122,7 @@
     "periodo": "2026-11",
     "personas_juridicas": 538814
    },
-   "segundos": 2.7
+   "segundos": 2.4
   }
  ],
  "arca": {
@@ -134,6 +133,6 @@
  },
  "repo": "https://github.com/artebleker/radar-locales",
  "version": "1.0.0",
- "commit": "404b68c77e3c8032a6bf6cd010027b37b632861e",
- "hoy": "2026-11-28"
+ "commit": "7dbb451825fef2ac076d1216f8030523f4def800",
+ "hoy": "2026-11-29"
 }
