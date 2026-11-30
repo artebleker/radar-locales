@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-29T15:08:09-03:00",
+ "actualizado": "2026-11-30T19:50:47-03:00",
  "zona_horaria": "America/Argentina/Buenos_Aires",
  "ventanas_dias": [
   7,
@@ -9,16 +9,16 @@
  ],
  "ventana_defecto": 30,
  "totales_ventana": {
-  "candidatos": 622,
+  "candidatos": 628,
   "por_estado": {
-   "abrio": 27,
-   "por_abrir": 14,
-   "detectado": 581
+   "abrio": 31,
+   "por_abrir": 15,
+   "detectado": 582
   },
   "por_confianza": {
-   "alta": 16,
-   "media": 150,
-   "baja": 456
+   "alta": 19,
+   "media": 152,
+   "baja": 457
   }
  },
  "partidos": [
@@ -48,10 +48,10 @@
    "licencia": "ODbL — © colaboradores de OpenStreetMap",
    "ok": true,
    "error": null,
-   "senales": 29,
+   "senales": 30,
    "avisos": [],
    "detalle": {},
-   "segundos": 870.4
+   "segundos": 71.8
   },
   {
    "fuente": "medios_rss",
@@ -60,10 +60,10 @@
    "licencia": "Solo título, medio, fecha y link de cada nota; el contenido es de cada medio",
    "ok": true,
    "error": null,
-   "senales": 11,
+   "senales": 12,
    "avisos": [],
    "detalle": {},
-   "segundos": 133.9
+   "segundos": 133.2
   },
   {
    "fuente": "directorios",
@@ -72,10 +72,10 @@
    "licencia": "Nombre de la tienda y link al directorio público de cada shopping",
    "ok": true,
    "error": null,
-   "senales": 0,
+   "senales": 4,
    "avisos": [],
    "detalle": {
-    "Unicenter": 324,
+    "Unicenter": 328,
     "Palmas del Pilar": 141,
     "Portal Escobar": 27,
     "Factory San Martín": 31,
@@ -84,7 +84,7 @@
     "Soleil Premium Outlet": 80,
     "Tortugas Open Mall": 146
    },
-   "segundos": 250.7
+   "segundos": 249.8
   },
   {
    "fuente": "sucursales",
@@ -96,17 +96,17 @@
    "senales": 0,
    "avisos": [
     "Frávega: BloqueadoPorRobots: robots.txt no permite https://www.fravega.com/sucursales",
-    "Bonafide: HTTPError: 404 Client Error: Not Found for url: https://www.bonafide.com.ar/wp-admin/admin-ajax.php?action=store_search&lat=-34.5266&lng=-58.5045&max_results=100&search_radius=5"
+    "Bonafide: HTTPError: 404 Client Error: Not Found for url: https://www.bonafide.com.ar/wp-admin/admin-ajax.php?action=store_search&lat=-34.5266&lng=-58.5045&max_results=100&search_radius=5",
+    "Havanna: HTTPError: 404 Client Error: Not Found for url: https://havanna.com.ar/_ajax/getLocalesByTipo"
    ],
    "detalle": {
     "Supermercados Día": 98,
     "Carrefour": 70,
     "Easy": 12,
     "Blaisten": 2,
-    "Simplicity": 17,
-    "Havanna": 15
+    "Simplicity": 17
    },
-   "segundos": 246.0
+   "segundos": 243.1
   },
   {
    "fuente": "padron",
@@ -115,14 +115,14 @@
    "licencia": "Datos públicos de ARCA; solo personas jurídicas",
    "ok": true,
    "error": null,
-   "senales": 88,
+   "senales": 90,
    "avisos": [],
    "detalle": {
     "descarga": "omitida",
     "periodo": "2026-11",
     "personas_juridicas": 538814
    },
-   "segundos": 2.4
+   "segundos": 3.2
   }
  ],
  "arca": {
@@ -133,6 +133,6 @@
  },
  "repo": "https://github.com/artebleker/radar-locales",
  "version": "1.0.0",
- "commit": "7dbb451825fef2ac076d1216f8030523f4def800",
- "hoy": "2026-11-29"
+ "commit": "449a4ee4a6a32907e663bb31e8af20a1c6e9a854",
+ "hoy": "2026-11-30"
 }

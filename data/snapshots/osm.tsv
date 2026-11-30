@@ -1,4 +1,4 @@
-# {"fecha": "2026-11-29", "partidos": ["Escobar", "Malvinas Argentinas", "Pilar", "San Fernando", "San Isidro", "San Martín", "Tigre", "Vicente López"], "elementos": 11030}
+# {"fecha": "2026-11-30", "partidos": ["Escobar", "Malvinas Argentinas", "Pilar", "San Fernando", "San Isidro", "San Martín", "Tigre", "Vicente López"], "elementos": 11031}
 node/573381693	1178b0c48a	shop=antiques	-34.444991	-58.757899	Antiguedades
 node/573459331	113fffb544	amenity=bar	-34.547265	-58.558874	
 node/573459334	99c8fb3a88	amenity=pharmacy	-34.552386	-58.558438	Farmacia El Aguila II
@@ -7392,7 +7392,7 @@ way/189884561	0acb41a792	amenity=restaurant	-34.414198	-58.584131	A Dos Manos
 way/189895552	e3d1ab6421	shop=boat	-34.408724	-58.592540	Astillero GG
 way/189904608	85025f5a4c	shop=boat	-34.413788	-58.591414	Primavera
 way/189917830	cf74234f9c	shop=wholesale	-34.444172	-58.593855	Maxiconsumo
-way/189917867	2babd09d83	shop=wholesale	-34.442607	-58.591871	Distribuidora Rino
+way/189917867	2babd09d83	shop=wholesale	-34.442600	-58.591871	Distribuidora Rino
 way/197611787	85f77f0e4a	shop=supermarket	-34.484098	-58.595302	ChangoMâs San Fernando
 way/205341252	aec0c322ed	shop=doityourself	-34.532634	-58.466073	Sodimac
 way/205341253	04f6c4f5d5	shop=supermarket	-34.531467	-58.466530	Carrefour
@@ -10145,7 +10145,7 @@ way/476353988	9dc9ecfd88	shop=car_parts	-34.422166	-58.591544	Black Team
 way/476353991	e66ecf6ec5	shop=bakery	-34.427097	-58.597745	La Porteña
 way/476353992	c4904bdd45	shop=convenience	-34.427764	-58.597627	Lucy
 way/476364938	89e55a8b74	shop=convenience	-34.428183	-58.597977	Damor
-way/476370389	f5dd7564d4	shop=trade	-34.442416	-58.591180	Mader-Bur
+way/476370389	f5dd7564d4	shop=trade	-34.442416	-58.591176	Mader-Bur
 way/476370390	38420cde07	shop=car_repair	-34.442794	-58.592421	Full Car
 way/476370391	1ab3dea3b1	amenity=restaurant	-34.443247	-58.596951	
 way/476370392	cc7b61d21e	shop=building_materials	-34.439510	-58.595557	Mundo Quebracho
@@ -11029,3 +11029,4 @@ way/1549530878	a1631b7eb7	shop=car_repair	-34.421816	-58.592481	Boxes
 way/1549530880	ffc8751f47	shop=car_repair	-34.421413	-58.592111	Chapa Pintura
 way/1549799017	a928ef1bf4	shop=wholesale	-34.441057	-58.585432	Yaguar
 way/1583931740	c79443642f	amenity=pharmacy	-34.496774	-58.544505	
+way/1587033502	ea508fd7f1	amenity=fast_food	-34.492085	-58.765375	
