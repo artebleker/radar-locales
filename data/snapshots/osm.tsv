@@ -1,4 +1,4 @@
-# {"fecha": "2026-11-30", "partidos": ["Escobar", "Malvinas Argentinas", "Pilar", "San Fernando", "San Isidro", "San Martín", "Tigre", "Vicente López"], "elementos": 11031}
+# {"fecha": "2026-12-02", "partidos": ["Escobar", "Malvinas Argentinas", "Pilar", "San Fernando", "San Isidro", "San Martín", "Tigre", "Vicente López"], "elementos": 11031}
 node/573381693	1178b0c48a	shop=antiques	-34.444991	-58.757899	Antiguedades
 node/573459331	113fffb544	amenity=bar	-34.547265	-58.558874	
 node/573459334	99c8fb3a88	amenity=pharmacy	-34.552386	-58.558438	Farmacia El Aguila II
@@ -7408,7 +7408,7 @@ way/241883018	700254516c	leisure=fitness_centre	-34.571108	-58.537449	Complejo O
 way/242508889	949a011385	shop=supermarket	-34.455690	-58.627669	Vea
 way/243360543	4735c2c820	shop=supermarket	-34.461482	-58.630011	Carrefour
 way/243360546	ef46cc93ae	shop=mall	-34.468063	-58.624463	Novo Pacheco
-way/245876159	ff08a02c70	shop=supermarket	-34.454686	-58.576770	Carrefour
+way/245876159	ff08a02c70	shop=supermarket	-34.454615	-58.576723	Carrefour
 way/249520610	242d54f428	amenity=restaurant	-34.444648	-58.539056	Dutch Café
 way/249522848	88c251a8b7	amenity=cafe	-34.450571	-58.523966	Bike & Coffee
 way/251428164	5667fb282b	shop=supermarket	-34.404224	-58.620549	Carrefour

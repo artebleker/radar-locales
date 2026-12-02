@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-30T19:50:47-03:00",
+ "actualizado": "2026-12-02T04:11:19-03:00",
  "zona_horaria": "America/Argentina/Buenos_Aires",
  "ventanas_dias": [
   7,
@@ -9,15 +9,15 @@
  ],
  "ventana_defecto": 30,
  "totales_ventana": {
-  "candidatos": 628,
+  "candidatos": 629,
   "por_estado": {
-   "abrio": 31,
-   "por_abrir": 15,
+   "abrio": 33,
+   "por_abrir": 14,
    "detectado": 582
   },
   "por_confianza": {
    "alta": 19,
-   "media": 152,
+   "media": 153,
    "baja": 457
   }
  },
@@ -51,7 +51,7 @@
    "senales": 30,
    "avisos": [],
    "detalle": {},
-   "segundos": 71.8
+   "segundos": 81.6
   },
   {
    "fuente": "medios_rss",
@@ -60,10 +60,10 @@
    "licencia": "Solo título, medio, fecha y link de cada nota; el contenido es de cada medio",
    "ok": true,
    "error": null,
-   "senales": 12,
+   "senales": 13,
    "avisos": [],
    "detalle": {},
-   "segundos": 133.2
+   "segundos": 134.6
   },
   {
    "fuente": "directorios",
@@ -72,7 +72,7 @@
    "licencia": "Nombre de la tienda y link al directorio público de cada shopping",
    "ok": true,
    "error": null,
-   "senales": 4,
+   "senales": 0,
    "avisos": [],
    "detalle": {
     "Unicenter": 328,
@@ -84,7 +84,7 @@
     "Soleil Premium Outlet": 80,
     "Tortugas Open Mall": 146
    },
-   "segundos": 249.8
+   "segundos": 256.0
   },
   {
    "fuente": "sucursales",
@@ -106,7 +106,7 @@
     "Blaisten": 2,
     "Simplicity": 17
    },
-   "segundos": 243.1
+   "segundos": 247.1
   },
   {
    "fuente": "padron",
@@ -122,7 +122,7 @@
     "periodo": "2026-11",
     "personas_juridicas": 538814
    },
-   "segundos": 3.2
+   "segundos": 3.1
   }
  ],
  "arca": {
@@ -133,6 +133,6 @@
  },
  "repo": "https://github.com/artebleker/radar-locales",
  "version": "1.0.0",
- "commit": "449a4ee4a6a32907e663bb31e8af20a1c6e9a854",
- "hoy": "2026-11-30"
+ "commit": "682c23caabd4e4ee211b8c0b26adcc3962adde8a",
+ "hoy": "2026-12-02"
 }
