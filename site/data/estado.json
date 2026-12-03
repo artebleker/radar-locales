@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-02T04:11:19-03:00",
+ "actualizado": "2026-12-03T08:56:58-03:00",
  "zona_horaria": "America/Argentina/Buenos_Aires",
  "ventanas_dias": [
   7,
@@ -9,16 +9,16 @@
  ],
  "ventana_defecto": 30,
  "totales_ventana": {
-  "candidatos": 629,
+  "candidatos": 627,
   "por_estado": {
    "abrio": 33,
    "por_abrir": 14,
-   "detectado": 582
+   "detectado": 580
   },
   "por_confianza": {
-   "alta": 19,
-   "media": 153,
-   "baja": 457
+   "alta": 17,
+   "media": 154,
+   "baja": 456
   }
  },
  "partidos": [
@@ -48,10 +48,10 @@
    "licencia": "ODbL — © colaboradores de OpenStreetMap",
    "ok": true,
    "error": null,
-   "senales": 30,
+   "senales": 29,
    "avisos": [],
    "detalle": {},
-   "segundos": 81.6
+   "segundos": 89.3
   },
   {
    "fuente": "medios_rss",
@@ -60,10 +60,10 @@
    "licencia": "Solo título, medio, fecha y link de cada nota; el contenido es de cada medio",
    "ok": true,
    "error": null,
-   "senales": 13,
+   "senales": 14,
    "avisos": [],
    "detalle": {},
-   "segundos": 134.6
+   "segundos": 136.0
   },
   {
    "fuente": "directorios",
@@ -72,7 +72,7 @@
    "licencia": "Nombre de la tienda y link al directorio público de cada shopping",
    "ok": true,
    "error": null,
-   "senales": 0,
+   "senales": 3,
    "avisos": [],
    "detalle": {
     "Unicenter": 328,
@@ -81,10 +81,10 @@
     "Factory San Martín": 31,
     "Paseo Champagnat": 91,
     "Remeros Plaza": 81,
-    "Soleil Premium Outlet": 80,
+    "Soleil Premium Outlet": 83,
     "Tortugas Open Mall": 146
    },
-   "segundos": 256.0
+   "segundos": 250.4
   },
   {
    "fuente": "sucursales",
@@ -106,7 +106,7 @@
     "Blaisten": 2,
     "Simplicity": 17
    },
-   "segundos": 247.1
+   "segundos": 245.5
   },
   {
    "fuente": "padron",
@@ -122,7 +122,7 @@
     "periodo": "2026-11",
     "personas_juridicas": 538814
    },
-   "segundos": 3.1
+   "segundos": 2.3
   }
  ],
  "arca": {
@@ -133,6 +133,6 @@
  },
  "repo": "https://github.com/artebleker/radar-locales",
  "version": "1.0.0",
- "commit": "682c23caabd4e4ee211b8c0b26adcc3962adde8a",
- "hoy": "2026-12-02"
+ "commit": "b4f2ea853fad81c1d50e02f709c1c8ce2da78dfa",
+ "hoy": "2026-12-03"
 }
