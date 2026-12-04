@@ -1,4 +1,4 @@
-# {"fecha": "2026-12-03", "partidos": ["Escobar", "Malvinas Argentinas", "Pilar", "San Fernando", "San Isidro", "San Martín", "Tigre", "Vicente López"], "elementos": 11031}
+# {"fecha": "2026-12-04", "partidos": ["Escobar", "Malvinas Argentinas", "Pilar", "San Fernando", "San Isidro", "San Martín", "Tigre", "Vicente López"], "elementos": 11032}
 node/573381693	1178b0c48a	shop=antiques	-34.444991	-58.757899	Antiguedades
 node/573459331	113fffb544	amenity=bar	-34.547265	-58.558874	
 node/573459334	99c8fb3a88	amenity=pharmacy	-34.552386	-58.558438	Farmacia El Aguila II
@@ -7432,6 +7432,7 @@ way/263892268	e196c56ece	shop=supermarket	-34.474468	-58.662024	Chango Mas
 way/264539694	d269732220	shop=department_store	-34.448439	-58.886338	ChangoMás
 way/264543739	04e89b74c0	amenity=restaurant	-34.445769	-58.760204	Restaurante Su Casa
 way/264667393	c767e84623	amenity=restaurant	-34.441771	-58.679090	Nona Catalina
+way/265965637	66bbc9fffd	shop=car	-34.443844	-58.598685	Kavak
 way/265971639	aa6821b8e9	shop=doityourself	-34.488201	-58.607934	Easy
 way/267124127	24dcb87b5d	amenity=restaurant	-34.388860	-58.625432	Marinas Bay
 way/267330992	058e839c84	shop=kiosk	-34.365698	-58.719594	Kiosco La Esquina de Punta Canal
