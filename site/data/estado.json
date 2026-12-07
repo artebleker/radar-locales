@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-06T15:07:53-03:00",
+ "actualizado": "2026-12-07T20:11:41-03:00",
  "zona_horaria": "America/Argentina/Buenos_Aires",
  "ventanas_dias": [
   7,
@@ -9,16 +9,16 @@
  ],
  "ventana_defecto": 30,
  "totales_ventana": {
-  "candidatos": 629,
+  "candidatos": 627,
   "por_estado": {
    "abrio": 43,
    "por_abrir": 12,
-   "detectado": 574
+   "detectado": 572
   },
   "por_confianza": {
    "alta": 22,
-   "media": 155,
-   "baja": 452
+   "media": 154,
+   "baja": 451
   }
  },
  "partidos": [
@@ -48,10 +48,10 @@
    "licencia": "ODbL — © colaboradores de OpenStreetMap",
    "ok": true,
    "error": null,
-   "senales": 24,
+   "senales": 23,
    "avisos": [],
    "detalle": {},
-   "segundos": 116.1
+   "segundos": 108.1
   },
   {
    "fuente": "medios_rss",
@@ -60,10 +60,10 @@
    "licencia": "Solo título, medio, fecha y link de cada nota; el contenido es de cada medio",
    "ok": true,
    "error": null,
-   "senales": 16,
+   "senales": 14,
    "avisos": [],
    "detalle": {},
-   "segundos": 135.2
+   "segundos": 131.8
   },
   {
    "fuente": "directorios",
@@ -72,7 +72,7 @@
    "licencia": "Nombre de la tienda y link al directorio público de cada shopping",
    "ok": true,
    "error": null,
-   "senales": 1,
+   "senales": 0,
    "avisos": [],
    "detalle": {
     "Unicenter": 328,
@@ -84,7 +84,7 @@
     "Soleil Premium Outlet": 83,
     "Tortugas Open Mall": 146
    },
-   "segundos": 250.8
+   "segundos": 252.5
   },
   {
    "fuente": "sucursales",
@@ -106,7 +106,7 @@
     "Blaisten": 2,
     "Simplicity": 17
    },
-   "segundos": 244.3
+   "segundos": 244.4
   },
   {
    "fuente": "padron",
@@ -122,7 +122,7 @@
     "periodo": "2026-11",
     "personas_juridicas": 538814
    },
-   "segundos": 3.2
+   "segundos": 3.4
   }
  ],
  "arca": {
@@ -133,6 +133,6 @@
  },
  "repo": "https://github.com/artebleker/radar-locales",
  "version": "1.0.0",
- "commit": "1c17a4a363893964336babbd08523bbd7a6a042f",
- "hoy": "2026-12-06"
+ "commit": "434915e290db08dea9be3051810f8dec637921c4",
+ "hoy": "2026-12-07"
 }
