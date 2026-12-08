@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-07T20:11:41-03:00",
+ "actualizado": "2026-12-08T18:31:40-03:00",
  "zona_horaria": "America/Argentina/Buenos_Aires",
  "ventanas_dias": [
   7,
@@ -9,16 +9,16 @@
  ],
  "ventana_defecto": 30,
  "totales_ventana": {
-  "candidatos": 627,
+  "candidatos": 629,
   "por_estado": {
-   "abrio": 43,
+   "abrio": 44,
    "por_abrir": 12,
-   "detectado": 572
+   "detectado": 573
   },
   "por_confianza": {
    "alta": 22,
-   "media": 154,
-   "baja": 451
+   "media": 155,
+   "baja": 452
   }
  },
  "partidos": [
@@ -48,10 +48,10 @@
    "licencia": "ODbL — © colaboradores de OpenStreetMap",
    "ok": true,
    "error": null,
-   "senales": 23,
+   "senales": 25,
    "avisos": [],
    "detalle": {},
-   "segundos": 108.1
+   "segundos": 87.2
   },
   {
    "fuente": "medios_rss",
@@ -60,10 +60,10 @@
    "licencia": "Solo título, medio, fecha y link de cada nota; el contenido es de cada medio",
    "ok": true,
    "error": null,
-   "senales": 14,
+   "senales": 15,
    "avisos": [],
    "detalle": {},
-   "segundos": 131.8
+   "segundos": 131.5
   },
   {
    "fuente": "directorios",
@@ -84,7 +84,7 @@
     "Soleil Premium Outlet": 83,
     "Tortugas Open Mall": 146
    },
-   "segundos": 252.5
+   "segundos": 251.1
   },
   {
    "fuente": "sucursales",
@@ -106,7 +106,7 @@
     "Blaisten": 2,
     "Simplicity": 17
    },
-   "segundos": 244.4
+   "segundos": 244.5
   },
   {
    "fuente": "padron",
@@ -122,7 +122,7 @@
     "periodo": "2026-11",
     "personas_juridicas": 538814
    },
-   "segundos": 3.4
+   "segundos": 2.8
   }
  ],
  "arca": {
@@ -133,6 +133,6 @@
  },
  "repo": "https://github.com/artebleker/radar-locales",
  "version": "1.0.0",
- "commit": "434915e290db08dea9be3051810f8dec637921c4",
- "hoy": "2026-12-07"
+ "commit": "885f8edd1e767006213b4df9448b88906e78ea19",
+ "hoy": "2026-12-08"
 }

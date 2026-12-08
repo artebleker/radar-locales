@@ -1,4 +1,4 @@
-# {"fecha": "2026-12-07", "partidos": ["Escobar", "Malvinas Argentinas", "Pilar", "San Fernando", "San Isidro", "San Martín", "Tigre", "Vicente López"], "elementos": 11032}
+# {"fecha": "2026-12-08", "partidos": ["Escobar", "Malvinas Argentinas", "Pilar", "San Fernando", "San Isidro", "San Martín", "Tigre", "Vicente López"], "elementos": 11033}
 node/573381693	1178b0c48a	shop=antiques	-34.444991	-58.757899	Antiguedades
 node/573459331	113fffb544	amenity=bar	-34.547265	-58.558874	
 node/573459334	99c8fb3a88	amenity=pharmacy	-34.552386	-58.558438	Farmacia El Aguila II
@@ -5202,7 +5202,7 @@ node/8384121452	a7a369f7cb	shop=car_repair	-34.471954	-58.756967
 node/8384121453	6e1fb77a8b	shop=kiosk	-34.470780	-58.759341	Nacho
 node/8384121455	5fa45c1967	shop=kiosk	-34.469032	-58.755697	
 node/8445994473	babdbd9e46	shop=appliance	-34.500293	-58.496885	Refrigeración La Lucila
-node/8456010807	80a0869b57	shop=trade	-34.497770	-58.554972	Reino
+node/8456010807	3ef41db8e0	shop=car	-34.497770	-58.554972	Zay Auto
 node/8490768916	d4d0b5dafc	amenity=ice_cream	-34.524129	-58.491493	Domo Helados
 node/8497909818	784c1721de	shop=convenience	-34.574020	-58.534086	La Primavera
 node/8568456653	e89bd5d98f	shop=food	-34.570732	-58.541807	Promo Fiesta
@@ -6607,6 +6607,7 @@ node/12120756256	042b237333	shop=stationery	-34.454174	-58.540172	Librería y ju
 node/12120756257	a526896d8d	shop=butcher	-34.455262	-58.540350	Reyba
 node/12140975390	ac3d85fc11	shop=general	-34.458352	-58.531735	Almacén El Túnel
 node/12140975392	5f121e8bd3	amenity=ice_cream	-34.458378	-58.531697	Dodo
+node/12150698413	a2af91efb2	shop=interior_decoration	-34.511473	-58.525237	Chula
 node/12164704627	4bd36cf553	shop=computer	-34.367449	-58.685813	Delta Computers
 node/12169305166	8370bb7851	shop=beauty	-34.502569	-58.715383	Nails naia
 node/12171110601	efdd79cda8	shop=pet	-34.452286	-58.615753	Scooby Pet Shop
@@ -7362,7 +7363,7 @@ way/40023548	45d82070bb	shop=doityourself	-34.510441	-58.534433	Easy
 way/55597611	57775aeeeb	shop=wholesale	-34.578233	-58.515908	Makro
 way/55602378	34244541b4	shop=supermarket	-34.585715	-58.518503	Carrefour
 way/77287262	db0607c195	shop=vacant	-34.509476	-58.522739	
-way/85913574	4199c04edc	shop=wholesale	-34.521520	-58.515024	Makro
+way/85913574	4507df85dc	shop=wholesale	-34.521520	-58.515024	Makro Giga
 way/86110945	cb51111582	shop=supermarket	-34.456516	-58.893422	Carrefour
 way/88609394	19cff1bcb3	shop=mall	-34.452638	-58.726886	Tortugas Open Mall
 way/95543978	d061f4f532	shop=doityourself	-34.587433	-58.518895	Sodimac
