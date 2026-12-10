@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-08T18:31:40-03:00",
+ "actualizado": "2026-12-09T21:18:38-03:00",
  "zona_horaria": "America/Argentina/Buenos_Aires",
  "ventanas_dias": [
   7,
@@ -9,14 +9,14 @@
  ],
  "ventana_defecto": 30,
  "totales_ventana": {
-  "candidatos": 629,
+  "candidatos": 630,
   "por_estado": {
-   "abrio": 44,
-   "por_abrir": 12,
-   "detectado": 573
+   "abrio": 45,
+   "por_abrir": 13,
+   "detectado": 572
   },
   "por_confianza": {
-   "alta": 22,
+   "alta": 23,
    "media": 155,
    "baja": 452
   }
@@ -48,10 +48,10 @@
    "licencia": "ODbL — © colaboradores de OpenStreetMap",
    "ok": true,
    "error": null,
-   "senales": 25,
+   "senales": 21,
    "avisos": [],
    "detalle": {},
-   "segundos": 87.2
+   "segundos": 47.0
   },
   {
    "fuente": "medios_rss",
@@ -61,9 +61,11 @@
    "ok": true,
    "error": null,
    "senales": 15,
-   "avisos": [],
+   "avisos": [
+    "Zona Norte Visión: ReadTimeout: HTTPSConnectionPool(host='zonanortevision.com.ar', port=443): Read timed out. (read timeout=60)"
+   ],
    "detalle": {},
-   "segundos": 131.5
+   "segundos": 359.3
   },
   {
    "fuente": "directorios",
@@ -72,10 +74,10 @@
    "licencia": "Nombre de la tienda y link al directorio público de cada shopping",
    "ok": true,
    "error": null,
-   "senales": 0,
+   "senales": 1,
    "avisos": [],
    "detalle": {
-    "Unicenter": 328,
+    "Unicenter": 329,
     "Palmas del Pilar": 141,
     "Portal Escobar": 28,
     "Factory San Martín": 31,
@@ -84,7 +86,7 @@
     "Soleil Premium Outlet": 83,
     "Tortugas Open Mall": 146
    },
-   "segundos": 251.1
+   "segundos": 276.8
   },
   {
    "fuente": "sucursales",
@@ -104,9 +106,9 @@
     "Carrefour": 70,
     "Easy": 12,
     "Blaisten": 2,
-    "Simplicity": 17
+    "Simplicity": 15
    },
-   "segundos": 244.5
+   "segundos": 243.4
   },
   {
    "fuente": "padron",
@@ -122,7 +124,7 @@
     "periodo": "2026-11",
     "personas_juridicas": 538814
    },
-   "segundos": 2.8
+   "segundos": 2.7
   }
  ],
  "arca": {
@@ -133,6 +135,6 @@
  },
  "repo": "https://github.com/artebleker/radar-locales",
  "version": "1.0.0",
- "commit": "885f8edd1e767006213b4df9448b88906e78ea19",
- "hoy": "2026-12-08"
+ "commit": "2f782388b92cbf9644d06e1cc2b32113178b5a2f",
+ "hoy": "2026-12-09"
 }
