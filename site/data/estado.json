@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-09T21:18:38-03:00",
+ "actualizado": "2026-12-10T23:50:34-03:00",
  "zona_horaria": "America/Argentina/Buenos_Aires",
  "ventanas_dias": [
   7,
@@ -11,14 +11,14 @@
  "totales_ventana": {
   "candidatos": 630,
   "por_estado": {
-   "abrio": 45,
+   "abrio": 46,
    "por_abrir": 13,
-   "detectado": 572
+   "detectado": 571
   },
   "por_confianza": {
    "alta": 23,
-   "media": 155,
-   "baja": 452
+   "media": 156,
+   "baja": 451
   }
  },
  "partidos": [
@@ -51,7 +51,7 @@
    "senales": 21,
    "avisos": [],
    "detalle": {},
-   "segundos": 47.0
+   "segundos": 54.1
   },
   {
    "fuente": "medios_rss",
@@ -60,12 +60,10 @@
    "licencia": "Solo título, medio, fecha y link de cada nota; el contenido es de cada medio",
    "ok": true,
    "error": null,
-   "senales": 15,
-   "avisos": [
-    "Zona Norte Visión: ReadTimeout: HTTPSConnectionPool(host='zonanortevision.com.ar', port=443): Read timed out. (read timeout=60)"
-   ],
+   "senales": 13,
+   "avisos": [],
    "detalle": {},
-   "segundos": 359.3
+   "segundos": 129.6
   },
   {
    "fuente": "directorios",
@@ -74,7 +72,7 @@
    "licencia": "Nombre de la tienda y link al directorio público de cada shopping",
    "ok": true,
    "error": null,
-   "senales": 1,
+   "senales": 0,
    "avisos": [],
    "detalle": {
     "Unicenter": 329,
@@ -86,7 +84,7 @@
     "Soleil Premium Outlet": 83,
     "Tortugas Open Mall": 146
    },
-   "segundos": 276.8
+   "segundos": 254.2
   },
   {
    "fuente": "sucursales",
@@ -108,7 +106,7 @@
     "Blaisten": 2,
     "Simplicity": 15
    },
-   "segundos": 243.4
+   "segundos": 242.9
   },
   {
    "fuente": "padron",
@@ -124,7 +122,7 @@
     "periodo": "2026-11",
     "personas_juridicas": 538814
    },
-   "segundos": 2.7
+   "segundos": 3.2
   }
  ],
  "arca": {
@@ -135,6 +133,6 @@
  },
  "repo": "https://github.com/artebleker/radar-locales",
  "version": "1.0.0",
- "commit": "2f782388b92cbf9644d06e1cc2b32113178b5a2f",
- "hoy": "2026-12-09"
+ "commit": "5b0c7372d4df2c3d242a0dec94a71f7be54ee6de",
+ "hoy": "2026-12-10"
 }

@@ -1,4 +1,4 @@
-# {"fecha": "2026-12-09", "partidos": ["Escobar", "Malvinas Argentinas", "Pilar", "San Fernando", "San Isidro", "San Martín", "Tigre", "Vicente López"], "elementos": 11033}
+# {"fecha": "2026-12-10", "partidos": ["Escobar", "Malvinas Argentinas", "Pilar", "San Fernando", "San Isidro", "San Martín", "Tigre", "Vicente López"], "elementos": 11033}
 node/573381693	1178b0c48a	shop=antiques	-34.444991	-58.757899	Antiguedades
 node/573459331	113fffb544	amenity=bar	-34.547265	-58.558874	
 node/573459334	99c8fb3a88	amenity=pharmacy	-34.552386	-58.558438	Farmacia El Aguila II
@@ -9351,7 +9351,7 @@ way/472753555	f258296471	amenity=restaurant	-34.531312	-58.499200	Finn McCool
 way/472760682	f175ab227f	shop=yes	-34.530845	-58.498115	Sanitarios Florida
 way/472777528	977ec6f6e4	shop=butcher	-34.530506	-58.497398	Campo Argentino
 way/472777532	16b987f882	shop=supermarket	-34.529980	-58.496387	Supermercado Tin Tin
-way/472777535	68832c951f	shop=building_materials	-34.529176	-58.494686	Florida Norte
+way/472777535	68832c951f	shop=building_materials	-34.529170	-58.494688	Florida Norte
 way/472783761	2347e63805	shop=yes	-34.528569	-58.493548	Kaiken
 way/472786587	537d025f51	shop=beauty	-34.527660	-58.491592	Blue Sun
 way/472791774	f52fe672e0	shop=hardware	-34.526281	-58.488753	Ferretería Garage
@@ -10485,7 +10485,7 @@ way/755752121	5db943e98f	shop=supermarket	-34.464270	-58.744690	Fantastico
 way/755888770	6bcb7591e8	amenity=pharmacy	-34.468479	-58.755169	Wasserman
 way/755949656	baeb9778af	shop=supermarket	-34.471956	-58.759327	Super Luna
 way/775626785	9428547886	shop=convenience	-34.248494	-58.722414	
-way/778041963	f2e1089bc6	amenity=restaurant	-34.531668	-58.495081	Restaurante "Florida Tenis Club"
+way/778041963	f2e1089bc6	amenity=restaurant	-34.531673	-58.495141	Restaurante "Florida Tenis Club"
 way/783664245	4e7b45807f	leisure=fitness_centre	-34.396325	-58.658864	Bigg
 way/784947306	523f47cef5	amenity=pharmacy	-34.428585	-58.725723	Denver Farma SA Planta Garín
 way/792340206	5690be21b5	shop=convenience	-34.476785	-58.599804	Almacén
