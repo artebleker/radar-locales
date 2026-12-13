@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-11T23:46:10-03:00",
+ "actualizado": "2026-12-12T22:26:38-03:00",
  "zona_horaria": "America/Argentina/Buenos_Aires",
  "ventanas_dias": [
   7,
@@ -9,16 +9,16 @@
  ],
  "ventana_defecto": 30,
  "totales_ventana": {
-  "candidatos": 621,
+  "candidatos": 412,
   "por_estado": {
    "abrio": 43,
-   "por_abrir": 13,
-   "detectado": 565
+   "por_abrir": 14,
+   "detectado": 355
   },
   "por_confianza": {
    "alta": 22,
-   "media": 152,
-   "baja": 447
+   "media": 59,
+   "baja": 331
   }
  },
  "partidos": [
@@ -51,7 +51,7 @@
    "senales": 20,
    "avisos": [],
    "detalle": {},
-   "segundos": 68.9
+   "segundos": 41.3
   },
   {
    "fuente": "medios_rss",
@@ -60,10 +60,12 @@
    "licencia": "Solo título, medio, fecha y link de cada nota; el contenido es de cada medio",
    "ok": true,
    "error": null,
-   "senales": 5,
-   "avisos": [],
+   "senales": 7,
+   "avisos": [
+    "Periódico Para Todos: HTTPError: 403 Client Error: Forbidden for url: https://periodicoparatodos.com.ar/feed/"
+   ],
    "detalle": {},
-   "segundos": 88.2
+   "segundos": 76.2
   },
   {
    "fuente": "directorios",
@@ -72,7 +74,7 @@
    "licencia": "Nombre de la tienda y link al directorio público de cada shopping",
    "ok": true,
    "error": null,
-   "senales": 2,
+   "senales": 0,
    "avisos": [
     "Paseo Champagnat: RuntimeError: 0 elementos contra 92 del snapshot; respuesta incompleta",
     "Remeros Plaza: RuntimeError: 0 elementos contra 81 del snapshot; respuesta incompleta"
@@ -85,7 +87,7 @@
     "Soleil Premium Outlet": 83,
     "Tortugas Open Mall": 146
    },
-   "segundos": 248.5
+   "segundos": 248.9
   },
   {
    "fuente": "sucursales",
@@ -134,6 +136,6 @@
  },
  "repo": "https://github.com/artebleker/radar-locales",
  "version": "1.0.0",
- "commit": "3d6d6116ac0ac5b99b3317e941c2e667b31c38af",
- "hoy": "2026-12-11"
+ "commit": "9ba840fb052bd5286c3a4c288ecb7e98f3debcb1",
+ "hoy": "2026-12-12"
 }
