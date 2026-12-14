@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-12T22:26:38-03:00",
+ "actualizado": "2026-12-13T22:17:10-03:00",
  "zona_horaria": "America/Argentina/Buenos_Aires",
  "ventanas_dias": [
   7,
@@ -9,16 +9,16 @@
  ],
  "ventana_defecto": 30,
  "totales_ventana": {
-  "candidatos": 412,
+  "candidatos": 259,
   "por_estado": {
-   "abrio": 43,
-   "por_abrir": 14,
-   "detectado": 355
+   "abrio": 41,
+   "por_abrir": 13,
+   "detectado": 205
   },
   "por_confianza": {
    "alta": 22,
-   "media": 59,
-   "baja": 331
+   "media": 54,
+   "baja": 183
   }
  },
  "partidos": [
@@ -51,7 +51,7 @@
    "senales": 20,
    "avisos": [],
    "detalle": {},
-   "segundos": 41.3
+   "segundos": 46.5
   },
   {
    "fuente": "medios_rss",
@@ -60,12 +60,12 @@
    "licencia": "Solo título, medio, fecha y link de cada nota; el contenido es de cada medio",
    "ok": true,
    "error": null,
-   "senales": 7,
+   "senales": 11,
    "avisos": [
-    "Periódico Para Todos: HTTPError: 403 Client Error: Forbidden for url: https://periodicoparatodos.com.ar/feed/"
+    "Zonales: SSLError: HTTPSConnectionPool(host='zonales.com', port=443): Max retries exceeded with url: /feed/ (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1085)')))"
    ],
    "detalle": {},
-   "segundos": 76.2
+   "segundos": 180.3
   },
   {
    "fuente": "directorios",
@@ -75,19 +75,18 @@
    "ok": true,
    "error": null,
    "senales": 0,
-   "avisos": [
-    "Paseo Champagnat: RuntimeError: 0 elementos contra 92 del snapshot; respuesta incompleta",
-    "Remeros Plaza: RuntimeError: 0 elementos contra 81 del snapshot; respuesta incompleta"
-   ],
+   "avisos": [],
    "detalle": {
     "Unicenter": 330,
     "Palmas del Pilar": 141,
     "Portal Escobar": 28,
     "Factory San Martín": 31,
+    "Paseo Champagnat": 92,
+    "Remeros Plaza": 81,
     "Soleil Premium Outlet": 83,
     "Tortugas Open Mall": 146
    },
-   "segundos": 248.9
+   "segundos": 249.1
   },
   {
    "fuente": "sucursales",
@@ -98,18 +97,18 @@
    "error": null,
    "senales": 0,
    "avisos": [
+    "Frávega: BloqueadoPorRobots: robots.txt no permite https://www.fravega.com/sucursales",
     "Bonafide: HTTPError: 404 Client Error: Not Found for url: https://www.bonafide.com.ar/wp-admin/admin-ajax.php?action=store_search&lat=-34.5266&lng=-58.5045&max_results=100&search_radius=5",
     "Havanna: HTTPError: 404 Client Error: Not Found for url: https://havanna.com.ar/_ajax/getLocalesByTipo"
    ],
    "detalle": {
-    "Frávega": 10,
     "Supermercados Día": 98,
     "Carrefour": 70,
     "Easy": 12,
     "Blaisten": 2,
     "Simplicity": 15
    },
-   "segundos": 245.4
+   "segundos": 242.9
   },
   {
    "fuente": "padron",
@@ -125,7 +124,7 @@
     "periodo": "2026-11",
     "personas_juridicas": 538814
    },
-   "segundos": 2.5
+   "segundos": 2.2
   }
  ],
  "arca": {
@@ -136,6 +135,6 @@
  },
  "repo": "https://github.com/artebleker/radar-locales",
  "version": "1.0.0",
- "commit": "9ba840fb052bd5286c3a4c288ecb7e98f3debcb1",
- "hoy": "2026-12-12"
+ "commit": "3af77a4e5c8c7d98b42225ddf70a7164c1cbf02e",
+ "hoy": "2026-12-13"
 }

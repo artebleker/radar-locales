@@ -1,4 +1,4 @@
-# {"fecha": "2026-12-12", "partidos": ["Escobar", "Malvinas Argentinas", "Pilar", "San Fernando", "San Isidro", "San Martín", "Tigre", "Vicente López"], "elementos": 11033}
+# {"fecha": "2026-12-13", "partidos": ["Escobar", "Malvinas Argentinas", "Pilar", "San Fernando", "San Isidro", "San Martín", "Tigre", "Vicente López"], "elementos": 11033}
 node/573381693	1178b0c48a	shop=antiques	-34.444991	-58.757899	Antiguedades
 node/573459331	113fffb544	amenity=bar	-34.547265	-58.558874	
 node/573459334	99c8fb3a88	amenity=pharmacy	-34.552386	-58.558438	Farmacia El Aguila II
@@ -4801,7 +4801,7 @@ node/5714228592	9428547886	shop=convenience	-34.343881	-58.726793
 node/5714228594	5dd3ea64aa	amenity=restaurant	-34.343849	-58.726149	Unido
 node/5745983982	04de5618e7	amenity=cafe	-34.469381	-58.511025	Bonafide
 node/5745983983	1ccf8e8c69	amenity=restaurant	-34.462267	-58.507980	Pura
-node/5745983985	e4edc53a13	amenity=restaurant	-34.469487	-58.511083	Coconaranja
+node/5745983985	4298a5b60c	amenity=restaurant	-34.469487	-58.511083	Coconaranja
 node/5747918987	7dc835b8fe	shop=health_food	-34.471438	-58.507473	Green Market
 node/5757544943	7464194b46	shop=car_parts	-34.496470	-58.556575	Tango Baterías
 node/5774352178	2832387cf4	shop=newsagent	-34.501582	-58.559531	
