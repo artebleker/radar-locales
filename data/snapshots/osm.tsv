@@ -1,4 +1,4 @@
-# {"fecha": "2026-12-13", "partidos": ["Escobar", "Malvinas Argentinas", "Pilar", "San Fernando", "San Isidro", "San Martín", "Tigre", "Vicente López"], "elementos": 11033}
+# {"fecha": "2026-12-15", "partidos": ["Escobar", "Malvinas Argentinas", "Pilar", "San Fernando", "San Isidro", "San Martín", "Tigre", "Vicente López"], "elementos": 11033}
 node/573381693	1178b0c48a	shop=antiques	-34.444991	-58.757899	Antiguedades
 node/573459331	113fffb544	amenity=bar	-34.547265	-58.558874	
 node/573459334	99c8fb3a88	amenity=pharmacy	-34.552386	-58.558438	Farmacia El Aguila II
@@ -7209,7 +7209,7 @@ node/14073243655	a596a6de45	amenity=fast_food	-34.531463	-58.513916	Magicamente 
 node/14073274229	38297c7c8a	amenity=fast_food	-34.526025	-58.519314	Il Fungo Pizza Bar
 node/14073317511	f249fc98a0	amenity=fast_food	-34.498278	-58.489184	Imperial
 node/14073339764	486631e6ce	amenity=fast_food	-34.497148	-58.489647	Astor
-node/14073365563	056cbf4be7	shop=bakery	-34.496955	-58.488738	Berna
+node/14073365563	f205868db1	shop=bakery	-34.496955	-58.488738	Berna
 node/14074213320	1586f77b78	shop=garden_centre	-34.453866	-58.640516	Los Tocos
 node/14077683157	9b00fc7ca7	shop=hardware	-34.585431	-58.527650	Ferrocenter
 node/14078488106	da0c91e848	shop=butcher	-34.417172	-58.598300	Avícola Rincón

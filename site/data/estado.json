@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-13T22:17:10-03:00",
+ "actualizado": "2026-12-15T03:57:17-03:00",
  "zona_horaria": "America/Argentina/Buenos_Aires",
  "ventanas_dias": [
   7,
@@ -9,16 +9,16 @@
  ],
  "ventana_defecto": 30,
  "totales_ventana": {
-  "candidatos": 259,
+  "candidatos": 257,
   "por_estado": {
-   "abrio": 41,
+   "abrio": 44,
    "por_abrir": 13,
-   "detectado": 205
+   "detectado": 200
   },
   "por_confianza": {
-   "alta": 22,
-   "media": 54,
-   "baja": 183
+   "alta": 25,
+   "media": 52,
+   "baja": 180
   }
  },
  "partidos": [
@@ -48,10 +48,10 @@
    "licencia": "ODbL — © colaboradores de OpenStreetMap",
    "ok": true,
    "error": null,
-   "senales": 20,
+   "senales": 17,
    "avisos": [],
    "detalle": {},
-   "segundos": 46.5
+   "segundos": 41.2
   },
   {
    "fuente": "medios_rss",
@@ -60,12 +60,10 @@
    "licencia": "Solo título, medio, fecha y link de cada nota; el contenido es de cada medio",
    "ok": true,
    "error": null,
-   "senales": 11,
-   "avisos": [
-    "Zonales: SSLError: HTTPSConnectionPool(host='zonales.com', port=443): Max retries exceeded with url: /feed/ (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1085)')))"
-   ],
+   "senales": 10,
+   "avisos": [],
    "detalle": {},
-   "segundos": 180.3
+   "segundos": 131.0
   },
   {
    "fuente": "directorios",
@@ -74,19 +72,19 @@
    "licencia": "Nombre de la tienda y link al directorio público de cada shopping",
    "ok": true,
    "error": null,
-   "senales": 0,
+   "senales": 4,
    "avisos": [],
    "detalle": {
-    "Unicenter": 330,
+    "Unicenter": 334,
     "Palmas del Pilar": 141,
     "Portal Escobar": 28,
     "Factory San Martín": 31,
     "Paseo Champagnat": 92,
     "Remeros Plaza": 81,
     "Soleil Premium Outlet": 83,
-    "Tortugas Open Mall": 146
+    "Tortugas Open Mall": 145
    },
-   "segundos": 249.1
+   "segundos": 250.1
   },
   {
    "fuente": "sucursales",
@@ -108,7 +106,7 @@
     "Blaisten": 2,
     "Simplicity": 15
    },
-   "segundos": 242.9
+   "segundos": 247.3
   },
   {
    "fuente": "padron",
@@ -135,6 +133,6 @@
  },
  "repo": "https://github.com/artebleker/radar-locales",
  "version": "1.0.0",
- "commit": "3af77a4e5c8c7d98b42225ddf70a7164c1cbf02e",
- "hoy": "2026-12-13"
+ "commit": "8de4873cdcb02226e739939fdcba98f94eb4b29f",
+ "hoy": "2026-12-15"
 }
