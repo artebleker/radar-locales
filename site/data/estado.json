@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-16T01:30:13-03:00",
+ "actualizado": "2026-12-16T16:36:09-03:00",
  "zona_horaria": "America/Argentina/Buenos_Aires",
  "ventanas_dias": [
   7,
@@ -9,16 +9,16 @@
  ],
  "ventana_defecto": 30,
  "totales_ventana": {
-  "candidatos": 257,
+  "candidatos": 262,
   "por_estado": {
    "abrio": 45,
-   "por_abrir": 14,
-   "detectado": 198
+   "por_abrir": 15,
+   "detectado": 202
   },
   "por_confianza": {
    "alta": 25,
-   "media": 52,
-   "baja": 180
+   "media": 55,
+   "baja": 182
   }
  },
  "partidos": [
@@ -46,12 +46,12 @@
    "tipo": "listado",
    "url": "https://www.openstreetmap.org",
    "licencia": "ODbL — © colaboradores de OpenStreetMap",
-   "ok": false,
-   "error": "RuntimeError: Todos los endpoints de Overpass fallaron: https://overpass-api.de/api/interpreter: HTTP 502 en https://overpass-api.de/api/interpreter | https://overpass.private.coffee/api/interpreter: Expecting value: line 1 column 1 (char 0) | https://maps.mail.ru/osm/tools/overpass/api/interpreter: HTTP 504 en https://maps.mail.ru/osm/tools/overpass/api/interpreter",
-   "senales": 0,
+   "ok": true,
+   "error": null,
+   "senales": 21,
    "avisos": [],
    "detalle": {},
-   "segundos": 167.8
+   "segundos": 81.9
   },
   {
    "fuente": "medios_rss",
@@ -60,10 +60,10 @@
    "licencia": "Solo título, medio, fecha y link de cada nota; el contenido es de cada medio",
    "ok": true,
    "error": null,
-   "senales": 11,
+   "senales": 12,
    "avisos": [],
    "detalle": {},
-   "segundos": 130.6
+   "segundos": 131.1
   },
   {
    "fuente": "directorios",
@@ -106,7 +106,7 @@
     "Blaisten": 2,
     "Simplicity": 15
    },
-   "segundos": 242.7
+   "segundos": 243.5
   },
   {
    "fuente": "padron",
@@ -122,7 +122,7 @@
     "periodo": "2026-11",
     "personas_juridicas": 538814
    },
-   "segundos": 2.8
+   "segundos": 3.3
   }
  ],
  "arca": {
@@ -133,6 +133,6 @@
  },
  "repo": "https://github.com/artebleker/radar-locales",
  "version": "1.0.0",
- "commit": "1a3ad3e4398c6eb9c621c247607f8e2060643ff9",
+ "commit": "0ba76504d1bdf9a9a0b07a040dcb6a5af6648180",
  "hoy": "2026-12-16"
 }
