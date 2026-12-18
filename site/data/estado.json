@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-17T12:59:26-03:00",
+ "actualizado": "2026-12-18T12:54:59-03:00",
  "zona_horaria": "America/Argentina/Buenos_Aires",
  "ventanas_dias": [
   7,
@@ -12,12 +12,12 @@
   "candidatos": 259,
   "por_estado": {
    "abrio": 46,
-   "por_abrir": 12,
-   "detectado": 201
+   "por_abrir": 13,
+   "detectado": 200
   },
   "por_confianza": {
-   "alta": 26,
-   "media": 53,
+   "alta": 27,
+   "media": 52,
    "baja": 180
   }
  },
@@ -51,7 +51,7 @@
    "senales": 18,
    "avisos": [],
    "detalle": {},
-   "segundos": 45.9
+   "segundos": 120.4
   },
   {
    "fuente": "medios_rss",
@@ -60,10 +60,10 @@
    "licencia": "Solo título, medio, fecha y link de cada nota; el contenido es de cada medio",
    "ok": true,
    "error": null,
-   "senales": 10,
+   "senales": 6,
    "avisos": [],
    "detalle": {},
-   "segundos": 132.5
+   "segundos": 95.0
   },
   {
    "fuente": "directorios",
@@ -73,18 +73,19 @@
    "ok": true,
    "error": null,
    "senales": 2,
-   "avisos": [],
+   "avisos": [
+    "Paseo Champagnat: RuntimeError: 0 elementos contra 92 del snapshot; respuesta incompleta",
+    "Remeros Plaza: RuntimeError: 0 elementos contra 81 del snapshot; respuesta incompleta"
+   ],
    "detalle": {
-    "Unicenter": 333,
+    "Unicenter": 335,
     "Palmas del Pilar": 142,
     "Portal Escobar": 28,
     "Factory San Martín": 31,
-    "Paseo Champagnat": 92,
-    "Remeros Plaza": 81,
     "Soleil Premium Outlet": 83,
     "Tortugas Open Mall": 145
    },
-   "segundos": 251.8
+   "segundos": 249.0
   },
   {
    "fuente": "sucursales",
@@ -95,18 +96,18 @@
    "error": null,
    "senales": 0,
    "avisos": [
-    "Frávega: BloqueadoPorRobots: robots.txt no permite https://www.fravega.com/sucursales",
     "Bonafide: HTTPError: 404 Client Error: Not Found for url: https://www.bonafide.com.ar/wp-admin/admin-ajax.php?action=store_search&lat=-34.5266&lng=-58.5045&max_results=100&search_radius=5",
     "Havanna: HTTPError: 404 Client Error: Not Found for url: https://havanna.com.ar/_ajax/getLocalesByTipo"
    ],
    "detalle": {
+    "Frávega": 10,
     "Supermercados Día": 98,
     "Carrefour": 70,
     "Easy": 12,
     "Blaisten": 2,
     "Simplicity": 15
    },
-   "segundos": 243.6
+   "segundos": 245.5
   },
   {
    "fuente": "padron",
@@ -122,7 +123,7 @@
     "periodo": "2026-11",
     "personas_juridicas": 538814
    },
-   "segundos": 2.8
+   "segundos": 2.5
   }
  ],
  "arca": {
@@ -133,6 +134,6 @@
  },
  "repo": "https://github.com/artebleker/radar-locales",
  "version": "1.0.0",
- "commit": "0d8012b563a394dbe4f7e39aaa1d70a571e3388b",
- "hoy": "2026-12-17"
+ "commit": "2e3119899713709fcd9a7fa65a085d1e09e8cb35",
+ "hoy": "2026-12-18"
 }
