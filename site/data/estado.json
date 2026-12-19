@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-18T12:54:59-03:00",
+ "actualizado": "2026-12-19T12:08:23-03:00",
  "zona_horaria": "America/Argentina/Buenos_Aires",
  "ventanas_dias": [
   7,
@@ -9,16 +9,16 @@
  ],
  "ventana_defecto": 30,
  "totales_ventana": {
-  "candidatos": 259,
+  "candidatos": 254,
   "por_estado": {
-   "abrio": 46,
-   "por_abrir": 13,
+   "abrio": 43,
+   "por_abrir": 11,
    "detectado": 200
   },
   "por_confianza": {
-   "alta": 27,
-   "media": 52,
-   "baja": 180
+   "alta": 24,
+   "media": 51,
+   "baja": 179
   }
  },
  "partidos": [
@@ -51,7 +51,7 @@
    "senales": 18,
    "avisos": [],
    "detalle": {},
-   "segundos": 120.4
+   "segundos": 190.7
   },
   {
    "fuente": "medios_rss",
@@ -60,10 +60,10 @@
    "licencia": "Solo título, medio, fecha y link de cada nota; el contenido es de cada medio",
    "ok": true,
    "error": null,
-   "senales": 6,
+   "senales": 9,
    "avisos": [],
    "detalle": {},
-   "segundos": 95.0
+   "segundos": 130.4
   },
   {
    "fuente": "directorios",
@@ -72,9 +72,8 @@
    "licencia": "Nombre de la tienda y link al directorio público de cada shopping",
    "ok": true,
    "error": null,
-   "senales": 2,
+   "senales": 0,
    "avisos": [
-    "Paseo Champagnat: RuntimeError: 0 elementos contra 92 del snapshot; respuesta incompleta",
     "Remeros Plaza: RuntimeError: 0 elementos contra 81 del snapshot; respuesta incompleta"
    ],
    "detalle": {
@@ -82,10 +81,11 @@
     "Palmas del Pilar": 142,
     "Portal Escobar": 28,
     "Factory San Martín": 31,
+    "Paseo Champagnat": 92,
     "Soleil Premium Outlet": 83,
     "Tortugas Open Mall": 145
    },
-   "segundos": 249.0
+   "segundos": 249.8
   },
   {
    "fuente": "sucursales",
@@ -107,7 +107,7 @@
     "Blaisten": 2,
     "Simplicity": 15
    },
-   "segundos": 245.5
+   "segundos": 246.8
   },
   {
    "fuente": "padron",
@@ -123,7 +123,7 @@
     "periodo": "2026-11",
     "personas_juridicas": 538814
    },
-   "segundos": 2.5
+   "segundos": 2.4
   }
  ],
  "arca": {
@@ -134,6 +134,6 @@
  },
  "repo": "https://github.com/artebleker/radar-locales",
  "version": "1.0.0",
- "commit": "2e3119899713709fcd9a7fa65a085d1e09e8cb35",
- "hoy": "2026-12-18"
+ "commit": "01b2b1aeee741fcff2c533db1a4b2453785078df",
+ "hoy": "2026-12-19"
 }
