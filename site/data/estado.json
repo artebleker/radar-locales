@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-19T12:08:23-03:00",
+ "actualizado": "2026-12-20T12:24:20-03:00",
  "zona_horaria": "America/Argentina/Buenos_Aires",
  "ventanas_dias": [
   7,
@@ -9,15 +9,15 @@
  ],
  "ventana_defecto": 30,
  "totales_ventana": {
-  "candidatos": 254,
+  "candidatos": 252,
   "por_estado": {
-   "abrio": 43,
-   "por_abrir": 11,
+   "abrio": 42,
+   "por_abrir": 10,
    "detectado": 200
   },
   "por_confianza": {
    "alta": 24,
-   "media": 51,
+   "media": 49,
    "baja": 179
   }
  },
@@ -51,7 +51,7 @@
    "senales": 18,
    "avisos": [],
    "detalle": {},
-   "segundos": 190.7
+   "segundos": 115.5
   },
   {
    "fuente": "medios_rss",
@@ -63,7 +63,7 @@
    "senales": 9,
    "avisos": [],
    "detalle": {},
-   "segundos": 130.4
+   "segundos": 137.3
   },
   {
    "fuente": "directorios",
@@ -73,19 +73,18 @@
    "ok": true,
    "error": null,
    "senales": 0,
-   "avisos": [
-    "Remeros Plaza: RuntimeError: 0 elementos contra 81 del snapshot; respuesta incompleta"
-   ],
+   "avisos": [],
    "detalle": {
     "Unicenter": 335,
     "Palmas del Pilar": 142,
     "Portal Escobar": 28,
     "Factory San Martín": 31,
     "Paseo Champagnat": 92,
+    "Remeros Plaza": 81,
     "Soleil Premium Outlet": 83,
     "Tortugas Open Mall": 145
    },
-   "segundos": 249.8
+   "segundos": 250.0
   },
   {
    "fuente": "sucursales",
@@ -96,18 +95,18 @@
    "error": null,
    "senales": 0,
    "avisos": [
+    "Frávega: BloqueadoPorRobots: robots.txt no permite https://www.fravega.com/sucursales",
     "Bonafide: HTTPError: 404 Client Error: Not Found for url: https://www.bonafide.com.ar/wp-admin/admin-ajax.php?action=store_search&lat=-34.5266&lng=-58.5045&max_results=100&search_radius=5",
     "Havanna: HTTPError: 404 Client Error: Not Found for url: https://havanna.com.ar/_ajax/getLocalesByTipo"
    ],
    "detalle": {
-    "Frávega": 10,
     "Supermercados Día": 98,
     "Carrefour": 70,
     "Easy": 12,
     "Blaisten": 2,
     "Simplicity": 15
    },
-   "segundos": 246.8
+   "segundos": 242.6
   },
   {
    "fuente": "padron",
@@ -116,14 +115,14 @@
    "licencia": "Datos públicos de ARCA; solo personas jurídicas",
    "ok": true,
    "error": null,
-   "senales": 94,
+   "senales": 95,
    "avisos": [],
    "detalle": {
-    "descarga": "omitida",
-    "periodo": "2026-11",
-    "personas_juridicas": 538814
+    "descarga": "actualizada",
+    "periodo": "2026-12",
+    "personas_juridicas": 540830
    },
-   "segundos": 2.4
+   "segundos": 188.1
   }
  ],
  "arca": {
@@ -134,6 +133,6 @@
  },
  "repo": "https://github.com/artebleker/radar-locales",
  "version": "1.0.0",
- "commit": "01b2b1aeee741fcff2c533db1a4b2453785078df",
- "hoy": "2026-12-19"
+ "commit": "5f564bc94728e68cc86d69b9b171560535b4729d",
+ "hoy": "2026-12-20"
 }
