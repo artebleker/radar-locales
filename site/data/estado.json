@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-21T16:21:22-03:00",
+ "actualizado": "2026-12-22T14:07:03-03:00",
  "zona_horaria": "America/Argentina/Buenos_Aires",
  "ventanas_dias": [
   7,
@@ -9,16 +9,16 @@
  ],
  "ventana_defecto": 30,
  "totales_ventana": {
-  "candidatos": 255,
+  "candidatos": 210,
   "por_estado": {
-   "abrio": 45,
-   "por_abrir": 10,
-   "detectado": 200
+   "abrio": 46,
+   "por_abrir": 11,
+   "detectado": 153
   },
   "por_confianza": {
    "alta": 27,
-   "media": 49,
-   "baja": 179
+   "media": 28,
+   "baja": 155
   }
  },
  "partidos": [
@@ -46,12 +46,12 @@
    "tipo": "listado",
    "url": "https://www.openstreetmap.org",
    "licencia": "ODbL — © colaboradores de OpenStreetMap",
-   "ok": false,
-   "error": "RuntimeError: Todos los endpoints de Overpass fallaron: https://overpass-api.de/api/interpreter: HTTP 502 en https://overpass-api.de/api/interpreter | https://overpass.private.coffee/api/interpreter: Expecting value: line 1 column 1 (char 0) | https://maps.mail.ru/osm/tools/overpass/api/interpreter: HTTP 504 en https://maps.mail.ru/osm/tools/overpass/api/interpreter",
-   "senales": 0,
+   "ok": true,
+   "error": null,
+   "senales": 20,
    "avisos": [],
    "detalle": {},
-   "segundos": 167.6
+   "segundos": 131.4
   },
   {
    "fuente": "medios_rss",
@@ -60,10 +60,10 @@
    "licencia": "Solo título, medio, fecha y link de cada nota; el contenido es de cada medio",
    "ok": true,
    "error": null,
-   "senales": 9,
+   "senales": 11,
    "avisos": [],
    "detalle": {},
-   "segundos": 133.5
+   "segundos": 161.1
   },
   {
    "fuente": "directorios",
@@ -72,7 +72,7 @@
    "licencia": "Nombre de la tienda y link al directorio público de cada shopping",
    "ok": true,
    "error": null,
-   "senales": 3,
+   "senales": 0,
    "avisos": [],
    "detalle": {
     "Unicenter": 336,
@@ -84,7 +84,7 @@
     "Soleil Premium Outlet": 83,
     "Tortugas Open Mall": 145
    },
-   "segundos": 253.0
+   "segundos": 253.2
   },
   {
    "fuente": "sucursales",
@@ -106,7 +106,7 @@
     "Blaisten": 2,
     "Simplicity": 15
    },
-   "segundos": 244.2
+   "segundos": 243.6
   },
   {
    "fuente": "padron",
@@ -122,7 +122,7 @@
     "periodo": "2026-12",
     "personas_juridicas": 540830
    },
-   "segundos": 3.2
+   "segundos": 2.5
   }
  ],
  "arca": {
@@ -133,6 +133,6 @@
  },
  "repo": "https://github.com/artebleker/radar-locales",
  "version": "1.0.0",
- "commit": "cf3108deb65b2c1ae04884a8811e556f20e462fc",
- "hoy": "2026-12-21"
+ "commit": "567ec2650306fbb510b3399d88b73f1d7119357c",
+ "hoy": "2026-12-22"
 }
