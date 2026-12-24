@@ -1,4 +1,4 @@
-# {"fecha": "2026-12-23", "partidos": ["Escobar", "Malvinas Argentinas", "Pilar", "San Fernando", "San Isidro", "San Martín", "Tigre", "Vicente López"], "elementos": 11035}
+# {"fecha": "2026-12-24", "partidos": ["Escobar", "Malvinas Argentinas", "Pilar", "San Fernando", "San Isidro", "San Martín", "Tigre", "Vicente López"], "elementos": 11037}
 node/573381693	1178b0c48a	shop=antiques	-34.444991	-58.757899	Antiguedades
 node/573459331	113fffb544	amenity=bar	-34.547265	-58.558874	
 node/573459334	99c8fb3a88	amenity=pharmacy	-34.552386	-58.558438	Farmacia El Aguila II
@@ -7349,6 +7349,8 @@ node/14420525163	90646e8b48	shop=bakery	-34.507162	-58.675519	Panadería Cecilia
 node/14420525164	00f8c7c71c	shop=stationery	-34.510254	-58.669407	Popurri
 node/14494129543	1863378800	shop=florist	-34.552038	-58.555998	Cathian
 node/14494129553	2832387cf4	shop=newsagent	-34.550788	-58.556432	
+node/14518754801	0bae5b5ef3	shop=supermarket	-34.435880	-58.991901	Lucia Market
+node/14518754901	cc57e2976d	shop=butcher	-34.434863	-58.990449	César
 relation/4273949	87acc64c7c	amenity=ice_cream	-34.360932	-58.800668	Helados Munchi's
 relation/4275234	973e722c83	shop=supermarket	-34.362958	-58.797344	Jumbo
 relation/6822367	fefecef5a1	shop=car	-34.482904	-58.625370	Hino
@@ -7676,7 +7678,7 @@ way/463800897	956744e102	shop=tyres	-34.499054	-58.542376	Corral Neumáticos
 way/463805870	a7516e88a5	shop=bathroom	-34.490816	-58.526231	Navarro Ache
 way/463805871	889505585e	shop=convenience	-34.489792	-58.524214	Shell Select
 way/463810080	febe6e4f25	shop=farm	-34.484118	-58.512258	Tienda La Choza
-way/463810081	b306d7049f	amenity=restaurant	-34.486744	-58.518419	Leny San
+way/463810081	7c8f5eb578	amenity=restaurant	-34.486744	-58.518419	Leny San
 way/463810087	f34318a804	shop=clothes	-34.488769	-58.522201	Etiqueta Negra
 way/463876462	9709289ab8	amenity=restaurant	-34.489227	-58.523156	Alfredo - Cucina Italiana
 way/463876467	16f65a1660	amenity=pharmacy	-34.490003	-58.524758	Farmamia
