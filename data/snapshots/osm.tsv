@@ -1,4 +1,4 @@
-# {"fecha": "2026-12-24", "partidos": ["Escobar", "Malvinas Argentinas", "Pilar", "San Fernando", "San Isidro", "San Martín", "Tigre", "Vicente López"], "elementos": 11037}
+# {"fecha": "2026-12-25", "partidos": ["Escobar", "Malvinas Argentinas", "Pilar", "San Fernando", "San Isidro", "San Martín", "Tigre", "Vicente López"], "elementos": 11037}
 node/573381693	1178b0c48a	shop=antiques	-34.444991	-58.757899	Antiguedades
 node/573459331	113fffb544	amenity=bar	-34.547265	-58.558874	
 node/573459334	99c8fb3a88	amenity=pharmacy	-34.552386	-58.558438	Farmacia El Aguila II
@@ -6607,7 +6607,6 @@ node/12120756256	042b237333	shop=stationery	-34.454174	-58.540172	Librería y ju
 node/12120756257	a526896d8d	shop=butcher	-34.455262	-58.540350	Reyba
 node/12140975390	ac3d85fc11	shop=general	-34.458352	-58.531735	Almacén El Túnel
 node/12140975392	5f121e8bd3	amenity=ice_cream	-34.458378	-58.531697	Dodo
-node/12150698413	a2af91efb2	shop=interior_decoration	-34.511473	-58.525237	Chula
 node/12164704627	4bd36cf553	shop=computer	-34.367449	-58.685813	Delta Computers
 node/12169305166	8370bb7851	shop=beauty	-34.502569	-58.715383	Nails naia
 node/12171110601	efdd79cda8	shop=pet	-34.452286	-58.615753	Scooby Pet Shop
@@ -7351,6 +7350,7 @@ node/14494129543	1863378800	shop=florist	-34.552038	-58.555998	Cathian
 node/14494129553	2832387cf4	shop=newsagent	-34.550788	-58.556432	
 node/14518754801	0bae5b5ef3	shop=supermarket	-34.435880	-58.991901	Lucia Market
 node/14518754901	cc57e2976d	shop=butcher	-34.434863	-58.990449	César
+node/14519632339	a2af91efb2	shop=interior_decoration	-34.511352	-58.525360	Chula
 relation/4273949	87acc64c7c	amenity=ice_cream	-34.360932	-58.800668	Helados Munchi's
 relation/4275234	973e722c83	shop=supermarket	-34.362958	-58.797344	Jumbo
 relation/6822367	fefecef5a1	shop=car	-34.482904	-58.625370	Hino
