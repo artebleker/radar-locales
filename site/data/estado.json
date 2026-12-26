@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-25T13:46:47-03:00",
+ "actualizado": "2026-12-26T12:50:23-03:00",
  "zona_horaria": "America/Argentina/Buenos_Aires",
  "ventanas_dias": [
   7,
@@ -9,16 +9,16 @@
  ],
  "ventana_defecto": 30,
  "totales_ventana": {
-  "candidatos": 92,
+  "candidatos": 97,
   "por_estado": {
-   "abrio": 53,
+   "abrio": 52,
    "por_abrir": 11,
-   "detectado": 28
+   "detectado": 34
   },
   "por_confianza": {
    "alta": 35,
-   "media": 26,
-   "baja": 31
+   "media": 25,
+   "baja": 37
   }
  },
  "partidos": [
@@ -48,10 +48,10 @@
    "licencia": "ODbL — © colaboradores de OpenStreetMap",
    "ok": true,
    "error": null,
-   "senales": 20,
+   "senales": 26,
    "avisos": [],
    "detalle": {},
-   "segundos": 2.2
+   "segundos": 2.5
   },
   {
    "fuente": "medios_rss",
@@ -60,10 +60,10 @@
    "licencia": "Solo título, medio, fecha y link de cada nota; el contenido es de cada medio",
    "ok": true,
    "error": null,
-   "senales": 9,
+   "senales": 5,
    "avisos": [],
    "detalle": {},
-   "segundos": 130.0
+   "segundos": 92.8
   },
   {
    "fuente": "directorios",
@@ -73,18 +73,19 @@
    "ok": true,
    "error": null,
    "senales": 0,
-   "avisos": [],
+   "avisos": [
+    "Paseo Champagnat: RuntimeError: 0 elementos contra 92 del snapshot; respuesta incompleta",
+    "Remeros Plaza: RuntimeError: 0 elementos contra 81 del snapshot; respuesta incompleta"
+   ],
    "detalle": {
     "Unicenter": 336,
     "Palmas del Pilar": 143,
     "Portal Escobar": 28,
     "Factory San Martín": 31,
-    "Paseo Champagnat": 92,
-    "Remeros Plaza": 81,
     "Soleil Premium Outlet": 86,
     "Tortugas Open Mall": 145
    },
-   "segundos": 250.0
+   "segundos": 278.9
   },
   {
    "fuente": "sucursales",
@@ -95,18 +96,18 @@
    "error": null,
    "senales": 0,
    "avisos": [
-    "Frávega: BloqueadoPorRobots: robots.txt no permite https://www.fravega.com/sucursales",
     "Bonafide: HTTPError: 404 Client Error: Not Found for url: https://www.bonafide.com.ar/wp-admin/admin-ajax.php?action=store_search&lat=-34.5266&lng=-58.5045&max_results=100&search_radius=5",
     "Havanna: HTTPError: 404 Client Error: Not Found for url: https://havanna.com.ar/_ajax/getLocalesByTipo"
    ],
    "detalle": {
+    "Frávega": 10,
     "Supermercados Día": 98,
     "Carrefour": 70,
     "Easy": 12,
     "Blaisten": 2,
     "Simplicity": 15
    },
-   "segundos": 243.5
+   "segundos": 246.7
   },
   {
    "fuente": "padron",
@@ -122,7 +123,7 @@
     "periodo": "2026-12",
     "personas_juridicas": 540830
    },
-   "segundos": 2.2
+   "segundos": 2.5
   }
  ],
  "arca": {
@@ -133,6 +134,6 @@
  },
  "repo": "https://github.com/artebleker/radar-locales",
  "version": "1.0.0",
- "commit": "38ca7f1a24cabc3a2cd2f635da32216086037a86",
- "hoy": "2026-12-25"
+ "commit": "66a7ad1b2382c379015ed348514fb8b71cd610ea",
+ "hoy": "2026-12-26"
 }
