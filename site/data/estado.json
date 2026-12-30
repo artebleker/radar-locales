@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-29T14:29:14-03:00",
+ "actualizado": "2026-12-30T17:12:06-03:00",
  "zona_horaria": "America/Argentina/Buenos_Aires",
  "ventanas_dias": [
   7,
@@ -9,16 +9,16 @@
  ],
  "ventana_defecto": 30,
  "totales_ventana": {
-  "candidatos": 143,
+  "candidatos": 152,
   "por_estado": {
-   "abrio": 114,
-   "por_abrir": 10,
-   "detectado": 19
+   "abrio": 116,
+   "por_abrir": 11,
+   "detectado": 25
   },
   "por_confianza": {
-   "alta": 98,
-   "media": 24,
-   "baja": 21
+   "alta": 100,
+   "media": 25,
+   "baja": 27
   }
  },
  "partidos": [
@@ -48,10 +48,10 @@
    "licencia": "ODbL — © colaboradores de OpenStreetMap",
    "ok": true,
    "error": null,
-   "senales": 12,
+   "senales": 19,
    "avisos": [],
    "detalle": {},
-   "segundos": 2.1
+   "segundos": 2.4
   },
   {
    "fuente": "medios_rss",
@@ -60,10 +60,10 @@
    "licencia": "Solo título, medio, fecha y link de cada nota; el contenido es de cada medio",
    "ok": true,
    "error": null,
-   "senales": 8,
+   "senales": 9,
    "avisos": [],
    "detalle": {},
-   "segundos": 127.6
+   "segundos": 129.5
   },
   {
    "fuente": "directorios",
@@ -84,7 +84,7 @@
     "Soleil Premium Outlet": 85,
     "Tortugas Open Mall": 207
    },
-   "segundos": 254.8
+   "segundos": 253.2
   },
   {
    "fuente": "sucursales",
@@ -93,20 +93,20 @@
    "licencia": "Datos públicos de sucursales publicados por cada cadena",
    "ok": true,
    "error": null,
-   "senales": 0,
+   "senales": 1,
    "avisos": [
     "Frávega: BloqueadoPorRobots: robots.txt no permite https://www.fravega.com/sucursales",
     "Bonafide: HTTPError: 404 Client Error: Not Found for url: https://www.bonafide.com.ar/wp-admin/admin-ajax.php?action=store_search&lat=-34.5266&lng=-58.5045&max_results=100&search_radius=5",
     "Havanna: HTTPError: 404 Client Error: Not Found for url: https://havanna.com.ar/_ajax/getLocalesByTipo"
    ],
    "detalle": {
-    "Supermercados Día": 98,
+    "Supermercados Día": 99,
     "Carrefour": 70,
     "Easy": 12,
     "Blaisten": 2,
     "Simplicity": 15
    },
-   "segundos": 243.8
+   "segundos": 247.0
   },
   {
    "fuente": "padron",
@@ -122,7 +122,7 @@
     "periodo": "2026-12",
     "personas_juridicas": 540830
    },
-   "segundos": 2.5
+   "segundos": 3.1
   }
  ],
  "arca": {
@@ -133,6 +133,6 @@
  },
  "repo": "https://github.com/artebleker/radar-locales",
  "version": "1.0.0",
- "commit": "79e4c6c4b271de8d30d153c5d5a13a19cf61f5b0",
- "hoy": "2026-12-29"
+ "commit": "0489f1bcf23bf1b6d7cbcf23c9bc8741d2a14207",
+ "hoy": "2026-12-30"
 }
