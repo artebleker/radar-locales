@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-30T17:12:06-03:00",
+ "actualizado": "2026-12-31T14:27:16-03:00",
  "zona_horaria": "America/Argentina/Buenos_Aires",
  "ventanas_dias": [
   7,
@@ -9,16 +9,16 @@
  ],
  "ventana_defecto": 30,
  "totales_ventana": {
-  "candidatos": 152,
+  "candidatos": 177,
   "por_estado": {
-   "abrio": 116,
-   "por_abrir": 11,
-   "detectado": 25
+   "abrio": 114,
+   "por_abrir": 10,
+   "detectado": 53
   },
   "por_confianza": {
-   "alta": 100,
-   "media": 25,
-   "baja": 27
+   "alta": 96,
+   "media": 27,
+   "baja": 54
   }
  },
  "partidos": [
@@ -48,10 +48,10 @@
    "licencia": "ODbL — © colaboradores de OpenStreetMap",
    "ok": true,
    "error": null,
-   "senales": 19,
+   "senales": 47,
    "avisos": [],
    "detalle": {},
-   "segundos": 2.4
+   "segundos": 2.6
   },
   {
    "fuente": "medios_rss",
@@ -60,10 +60,10 @@
    "licencia": "Solo título, medio, fecha y link de cada nota; el contenido es de cada medio",
    "ok": true,
    "error": null,
-   "senales": 9,
+   "senales": 12,
    "avisos": [],
    "detalle": {},
-   "segundos": 129.5
+   "segundos": 128.3
   },
   {
    "fuente": "directorios",
@@ -84,7 +84,7 @@
     "Soleil Premium Outlet": 85,
     "Tortugas Open Mall": 207
    },
-   "segundos": 253.2
+   "segundos": 251.2
   },
   {
    "fuente": "sucursales",
@@ -93,7 +93,7 @@
    "licencia": "Datos públicos de sucursales publicados por cada cadena",
    "ok": true,
    "error": null,
-   "senales": 1,
+   "senales": 0,
    "avisos": [
     "Frávega: BloqueadoPorRobots: robots.txt no permite https://www.fravega.com/sucursales",
     "Bonafide: HTTPError: 404 Client Error: Not Found for url: https://www.bonafide.com.ar/wp-admin/admin-ajax.php?action=store_search&lat=-34.5266&lng=-58.5045&max_results=100&search_radius=5",
@@ -106,7 +106,7 @@
     "Blaisten": 2,
     "Simplicity": 15
    },
-   "segundos": 247.0
+   "segundos": 247.2
   },
   {
    "fuente": "padron",
@@ -115,14 +115,14 @@
    "licencia": "Datos públicos de ARCA; solo personas jurídicas",
    "ok": true,
    "error": null,
-   "senales": 110,
+   "senales": 116,
    "avisos": [],
    "detalle": {
     "descarga": "omitida",
     "periodo": "2026-12",
     "personas_juridicas": 540830
    },
-   "segundos": 3.1
+   "segundos": 3.2
   }
  ],
  "arca": {
@@ -133,6 +133,6 @@
  },
  "repo": "https://github.com/artebleker/radar-locales",
  "version": "1.0.0",
- "commit": "0489f1bcf23bf1b6d7cbcf23c9bc8741d2a14207",
- "hoy": "2026-12-30"
+ "commit": "b778027d8c6aa4f2d3084f21538f92d596bb089e",
+ "hoy": "2026-12-31"
 }
