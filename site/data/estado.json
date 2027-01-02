@@ -1,5 +1,5 @@
 {
- "actualizado": "2027-01-01T14:39:30-03:00",
+ "actualizado": "2027-01-02T13:30:33-03:00",
  "zona_horaria": "America/Argentina/Buenos_Aires",
  "ventanas_dias": [
   7,
@@ -9,16 +9,16 @@
  ],
  "ventana_defecto": 30,
  "totales_ventana": {
-  "candidatos": 175,
+  "candidatos": 174,
   "por_estado": {
-   "abrio": 112,
+   "abrio": 110,
    "por_abrir": 10,
-   "detectado": 53
+   "detectado": 54
   },
   "por_confianza": {
    "alta": 96,
-   "media": 26,
-   "baja": 53
+   "media": 24,
+   "baja": 54
   }
  },
  "partidos": [
@@ -51,7 +51,7 @@
    "senales": 34,
    "avisos": [],
    "detalle": {},
-   "segundos": 2.1
+   "segundos": 2.0
   },
   {
    "fuente": "medios_rss",
@@ -60,10 +60,10 @@
    "licencia": "Solo título, medio, fecha y link de cada nota; el contenido es de cada medio",
    "ok": true,
    "error": null,
-   "senales": 10,
+   "senales": 9,
    "avisos": [],
    "detalle": {},
-   "segundos": 127.4
+   "segundos": 125.9
   },
   {
    "fuente": "directorios",
@@ -80,11 +80,11 @@
     "Portal Escobar": 28,
     "Factory San Martín": 31,
     "Paseo Champagnat": 92,
-    "Remeros Plaza": 80,
+    "Remeros Plaza": 78,
     "Soleil Premium Outlet": 85,
     "Tortugas Open Mall": 207
    },
-   "segundos": 298.8
+   "segundos": 256.3
   },
   {
    "fuente": "sucursales",
@@ -101,12 +101,12 @@
    ],
    "detalle": {
     "Supermercados Día": 99,
-    "Carrefour": 70,
+    "Carrefour": 69,
     "Easy": 12,
     "Blaisten": 2,
     "Simplicity": 15
    },
-   "segundos": 246.5
+   "segundos": 246.0
   },
   {
    "fuente": "padron",
@@ -122,7 +122,7 @@
     "periodo": "2026-12",
     "personas_juridicas": 540830
    },
-   "segundos": 2.7
+   "segundos": 3.5
   }
  ],
  "arca": {
@@ -133,6 +133,6 @@
  },
  "repo": "https://github.com/artebleker/radar-locales",
  "version": "1.0.0",
- "commit": "9975452fbb2de102ca7d79950fc9bf0bb6fdd26b",
- "hoy": "2027-01-01"
+ "commit": "4d70cf7fb494da494b6ec36de56b10f87f672bdf",
+ "hoy": "2027-01-02"
 }
